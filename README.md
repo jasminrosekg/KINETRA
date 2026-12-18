@@ -14,3 +14,18 @@ An AI-powered real-time biomechanical screener and preventive health companion b
 1. **Install dependencies:**
    ```bash
    pip install opencv-python mediapipe numpy
+## Project Impact
+
+KINETRA aims to make preventive movement analysis more accessible through AI-powered technology.
+
+### Target Users
+- Senior citizens who need support with mobility and fall-risk awareness.
+- Individuals undergoing post-injury rehabilitation.
+- Athletes looking to monitor movement patterns.
+- Everyday users interested in improving movement awareness.
+
+### Our Goal
+To combine real-time computer vision, biomechanical analysis, and multilingual voice assistance into an accessible preventive health companion.
+
+### Safety and Clinical Review
+KINETRA is designed as a screening and movement-awareness support tool. Its outputs are not a medical diagnosis or a replacement for professional assessment. Clinical decisions should be made by qualified healthcare professionals.
